@@ -10,7 +10,7 @@ from job_category import detect_job_category
 BASE_URL = "https://www.hellowork.mhlw.go.jp"
 DETAIL_BASE = BASE_URL + "/kensaku/"
 
-MAX_JOBS = 1000
+MAX_JOBS = 2000
 
 # ----------------------------
 # Helper functions
@@ -361,10 +361,10 @@ with sync_playwright() as p:
     df = df.reindex(columns=columns)
 
     print(f"กำลังบันทึก Excel ({len(rows)} งาน)...")
-    df.to_excel("jobs6.xlsx", index=False)
+    df.to_excel("jobs7.xlsx", index=False)
 
     print("=" * 60)
-    print("บันทึก jobs6.xlsx สำเร็จ")
+    print("บันทึก jobs7.xlsx สำเร็จ")
     print("จำนวนข้อมูล =", len(df))
     print("=" * 60)
 
